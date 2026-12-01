@@ -18,13 +18,13 @@
         "url": "https://github.com/roncli/node-database.git"
     },
     "dependencies": {
-        "mssql": "12.8.1"
+        "mssql": "12.8.3"
     },
     "devDependencies": {
         "@eslint/js": "10.0.1",
         "@stylistic/eslint-plugin": "6.0.1",
         "@types/jest": "30.0.0",
-        "@types/mssql": "12.3.1",
+        "@types/mssql": "12.3.2",
         "eslint-plugin-jsdoc": "65.6.0",
         "jest": "30.0.5"
     },
